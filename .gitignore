@@ -1,0 +1,42 @@
+# Logs
+/[Ll]ogs/
+/[Ll]og.log
+
+# Temporary generated files
+/[Tt]emp/
+/[Oo]bj/
+
+# Never ignore Asset meta data
+!/[Aa]ssets/**/*.meta
+
+# Ignore the Library folder since it has all Unity generated stuff
+/[Ll]ibrary/
+
+# Ignore the local History folder
+.History/
+
+# Ignore UserSettings
+/[Uu]ser[Ss]ettings/
+
+# Rider IDE
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+*.csproj
+*.sln
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Crash dumps
+mono_crash.mem.*
+*.blob
